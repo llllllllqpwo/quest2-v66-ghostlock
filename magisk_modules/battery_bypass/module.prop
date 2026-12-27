@@ -1,0 +1,6 @@
+id=battery_bypass
+name=Quest 2 Battery Bypass
+version=1.0
+versionCode=1
+author=v66
+description=70%以上将 force_main_fcc 限制为 50000(50mA) 实现USB供电不充电，50%以下恢复1800000充到70%

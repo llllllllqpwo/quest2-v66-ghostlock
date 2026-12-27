@@ -1,0 +1,6 @@
+logs/
+*.log
+*.out
+*.err
+_ao_*.txt
+_ae_*.txt
